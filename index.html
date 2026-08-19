@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ms" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegAIbyte | Pasukan E-Sukan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        neon: {
+                            blue: '#00f0ff',
+                            dark: '#0a0e1a',
+                            darker: '#060912',
+                        }
+                    },
+                    fontFamily: {
+                        gaming: ['Orbitron', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-neon': 'pulseNeon 2s ease-in-out infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        pulseNeon: {
+                            '0%, 100%': { boxShadow: '0 0 5px #00f0ff, 0 0 10px #00f0ff, 0 0 20px #00f0ff' },
+                            '50%': { boxShadow: '0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 40px #00f0ff, 0 0 80px #00f0ff' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #060912;
+        }
+        .neon-text {
+            text-shadow: 0 0 7px #00f0ff, 0 0 10px #00f0ff, 0 0 21px #00f0ff, 0 0 42px #0077ff;
+        }
+        .neon-border {
+            box-shadow: 0 0 5px #00f0ff, 0 0 10px #00f0ff, inset 0 0 5px #00f0ff;
+        }
+        .bg-grid {
+            background-image: 
+                linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        .gradient-overlay {
+            background: radial-gradient(ellipse at center, rgba(0, 240, 255, 0.05) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-neon-darker text-white font-gaming overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-neon-darker/80 backdrop-blur-md border-b border-neon-blue/20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-black text-neon-blue neon-text tracking-wider">MegAIbyte</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+                <a href="#tentang" class="hover:text-neon-blue transition-colors duration-300">Tentang</a>
+                <a href="#permainan" class="hover:text-neon-blue transition-colors duration-300">Permainan</a>
+                <a href="#pasukan" class="hover:text-neon-blue transition-colors duration-300">Pasukan</a>
+                <a href="#sertai" class="hover:text-neon-blue transition-colors duration-300">Sertai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center bg-grid gradient-overlay">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-neon-darker"></div>
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <div class="animate-float">
+                <h1 class="text-6xl md:text-8xl font-black mb-4 neon-text text-neon-blue tracking-tight">
+                    MegAIbyte
+                </h1>
+            </div>
+            <p class="text-xl md:text-2xl text-gray-300 mb-4 font-light tracking-wide">
+                Pasukan E-Sukan Profesional
+            </p>
+            <p class="text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Menguasai arena digital dengan strategi, kemahiran, dan semangat juang yang tiada tandingan.
+            </p>
+            <a href="#sertai" class="inline-block px-10 py-4 bg-transparent border-2 border-neon-blue text-neon-blue font-bold uppercase tracking-widest rounded-md animate-pulse-neon hover:bg-neon-blue hover:text-neon-darker transition-all duration-300 text-lg">
+                Sertai Pasukan Kami
+            </a>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-neon-blue neon-text">Tentang Kami</h2>
+            <div class="w-24 h-1 bg-neon-blue mx-auto mb-12 rounded-full"></div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-neon-dark/50 border border-neon-blue/20 rounded-xl p-8 text-center hover:border-neon-blue/60 transition-all duration-300 hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-3 text-neon-blue">Misi</h3>
+                    <p class="text-gray-400">Menjadi pasukan e-sukan terbaik di Asia Tenggara dengan membina bakat-bakat muda berbakat.</p>
+                </div>
+                <div class="bg-neon-dark/50 border border-neon-blue/20 rounded-xl p-8 text-center hover:border-neon-blue/60 transition-all duration-300 hover:-translate-y-2">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="text-xl font-bold mb-3 text-neon-blue">Kekuatan</h3>
+                    <p class="text-gray-400">Latihan intensif, strategi yang mantap, dan kerja berpasukan yang utuh menjadi teras kejayaan kami.</p>
+                </div>
+                <div class="bg-neon-dark/50 border border-neon-blue/20 rounded-xl p-8 text-center hover:border-neon-blue/60 transition-all duration-300 hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="text-xl font-bold mb-3 text-neon-blue">Pencapaian</h3>
+                    <p class="text-gray-400">Lebih 50 kejuaraan dimenangi dan terus mencipta sejarah dalam dunia e-sukan tempatan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="permainan" class="py-24 px-6 bg-neon-dark/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-neon-blue neon-text">Permainan Kami</h2>
+            <div class="w-24 h-1 bg-neon-blue mx-auto mb-12 rounded-full"></div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="neon-border rounded-xl p-6 text-center bg-neon-darker hover:scale-105 transition-transform duration-300">
+                    <div class="text-3xl mb-3">🎮</div>
+                    <h3 class="font-bold text-sm uppercase tracking-wider">Valorant</h3>
+                </div>
+                <div class="neon-border rounded-xl p-6 text-center bg-neon-darker hover:scale-105 transition-transform duration-300">
+                    <div class="text-3xl mb-3">⚔️</div>
+                    <h3 class="font-bold text-sm uppercase tracking-wider">MLBB</h3>
+                </div>
+                <div class="neon-border rounded-xl p-6 text-center bg-neon-darker hover:scale-105 transition-transform duration-300">
+                    <div class="text-3xl mb-3">🔫</div>
+                    <h3 class="font-bold text-sm uppercase tracking-wider">PUBG Mobile</h3>
+                </div>
+                <div class="neon-border rounded-xl p-6 text-center bg-neon-darker hover:scale-105 transition-transform duration-300">
+                    <div class="text-3xl mb-3">🏎️</div>
+                    <h3 class="font-bold text-sm uppercase tracking-wider">Rocket League</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="pasukan" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-neon-blue neon-text">Ahli Pasukan</h2>
+            <div class="w-24 h-1 bg-neon-blue mx-auto mb-12 rounded-full"></div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center group">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-br from-neon-blue/20 to-neon-dark border-2 border-neon-blue/40 flex items-center justify-center group-hover:border-neon-blue transition-all duration-300">
+                        <span class="text-4xl">👨‍💻</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-neon-blue">ShadowByte</h3>
+                    <p class="text-gray-400 text-sm">Kapten & IGL</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-br from-neon-blue/20 to-neon-dark border-2 border-neon-blue/40 flex items-center justify-center group-hover:border-neon-blue transition-all duration-300">
+                        <span class="text-4xl">🎯</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-neon-blue">NexusAim</h3>
+                    <p class="text-gray-400 text-sm">Penembak Jitu</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-br from-neon-blue/20 to-neon-dark border-2 border-neon-blue/40 flex items-center justify-center group-hover:border-neon-blue transition-all duration-300">
+                        <span class="text-4xl">🛡️</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-neon-blue">CyberWall</h3>
+                    <p class="text-gray-400 text-sm">Pertahanan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="sertai" class="py-24 px-6 bg-neon-dark/30">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-4 text-neon-blue neon-text">Sertai Pasukan Kami</h2>
+            <div class="w-24 h-1 bg-neon-blue mx-auto mb-8 rounded-full"></div>
+            <p class="text-gray-300 mb-10 text-lg leading-relaxed">
+                Adakah anda seorang pemain yang bersemangat tinggi dan ingin bersaing di peringkat profesional? 
+                Kami sentiasa mencari bakat-bakat baharu untuk menyertai keluarga MegAIbyte!
+            </p>
+            <div class="bg-neon-darker border border-neon-blue/30 rounded-xl p-8 mb-8">
+                <h3 class="text-xl font-bold text-neon-blue mb-6">Syarat Penyertaan</h3>
+                <ul class="text-left text-gray-300 space-y-3 max-w-md mx-auto">
+                    <li class="flex items-center gap-3">
+                        <span class="text-neon-blue">▹</span> Berumur 16 tahun ke atas
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-neon-blue">▹</span> Berpengalaman dalam permainan kompetitif
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-neon-blue">▹</span> Boleh berlatih sekurang-kurangnya 4 jam sehari
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-neon-blue">▹</span> Mempunyai semangat berpasukan yang tinggi
+                    </li>
+                </ul>
+            </div>
+            <a href="mailto:sertai@megaibyte.gg" class="inline-block px-12 py-5 bg-neon-blue text-neon-darker font-black uppercase tracking-widest rounded-md hover:bg-white hover:shadow-[0_0_30px_#00f0ff] transition-all duration-300 text-lg">
+                Sertai Pasukan Kami
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-neon-blue/20">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-black text-neon-blue neon-text">MegAIbyte</span>
+                <p class="text-gray-500 text-sm mt-1">© 2026 MegAIbyte Esports. Hak Cipta Terpelihara.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300 text-sm uppercase tracking-wider">Discord</a>
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300 text-sm uppercase tracking-wider">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300 text-sm uppercase tracking-wider">YouTube</a>
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300 text-sm uppercase tracking-wider">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
